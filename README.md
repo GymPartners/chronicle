@@ -77,3 +77,16 @@ docker compose up -d
   download videos.
 - Watch progress is kept per lesson, with no user accounts. The app is made
   for one person.
+
+## Licence
+
+Copyright (C) 2026 GymPartners.
+
+Chronicle is free software under the
+[GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0-only). You can
+use, change and share it. If you share a changed version, or run one as a
+website or online service, you must make your source code available under the
+same licence.
+
+The licence covers the code and the lesson list. The videos belong to their
+YouTube channels and are only embedded.
