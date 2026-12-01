@@ -10,8 +10,10 @@ services:
       - "5432:5432"
     volumes:
       - chronicle_db_data:/var/lib/postgresql/data
+      # First start only (empty volume): loads the schema and all lessons.
+      - ./db/init:/docker-entrypoint-initdb.d:ro
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U chronicle"]
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U chronicle"]
       interval: 5s
       timeout: 5s
       retries: 10
