@@ -80,7 +80,7 @@ docker compose up -d
 
 ## Licence
 
-Copyright (C) 2026 GymPartners.
+Copyright (C) 2026 Gym Partners Ltd.
 
 Chronicle is free software under the
 [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0-only). You can
